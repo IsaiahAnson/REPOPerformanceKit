@@ -70,7 +70,7 @@ The DLL lands in `src/bin/Release/net472/REPOPerformance.dll`. The plugin versio
 
 `python tools/make_package.py` builds the DLL and writes the Thunderstore zip to `dist/`. The README inside that zip leaves out the parts of this file marked `github-only`: the download card, the link to the Thunderstore page, and the sections on approach, building from source and the license.
 
-To use the precompiled DLL: drop `REPOPerformance.dll` into `<BepInEx profile>/BepInEx/plugins/REPOPerformanceKit/` and launch the game; configuration is read from `BepInEx/config/com.mentalize.repoperformance.cfg`, generated with defaults on first run.
+For a prebuilt DLL, download the package from [Thunderstore](https://thunderstore.io/c/repo/p/Mentalize/REPOPerformanceKit/) (or the `REPOPerformance` artifact of the latest Build run), drop `REPOPerformance.dll` into `<BepInEx profile>/BepInEx/plugins/REPOPerformanceKit/` and launch the game; configuration is read from `BepInEx/config/com.mentalize.repoperformance.cfg`, generated with defaults on first run.
 <!-- github-only:end -->
 
 ## Compatibility

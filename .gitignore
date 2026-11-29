@@ -1,4 +1,6 @@
-# Build output
+# Build output (releases ship through Thunderstore, not the repo)
+/*.dll
+/*.zip
 bin/
 obj/
 dist/
